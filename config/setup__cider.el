@@ -49,6 +49,8 @@
    cider-save-file-on-load nil
    cider-repl-use-clojure-font-lock t
    cider-repl-display-help-banner nil
+   ;; Built-in flash of the evaluated form (CIDER >= 2.1)
+   cider-flash-evaluated-region 'my/eval-success-face
 
    cider-prompt-for-symbol t
    cider-special-mode-truncate-lines nil

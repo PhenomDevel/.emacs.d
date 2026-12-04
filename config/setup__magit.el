@@ -16,6 +16,9 @@
   (magit-diff-removed-highlight ((t (:background "#770000" :foreground "#FFFFFF"))))
 
   :config
-  (setq magit-cygwin-mount-points nil))
+  ;; Status buffer fills the frame, q restores the previous layout
+  (setq magit-cygwin-mount-points nil
+        magit-display-buffer-function #'magit-display-buffer-fullframe-status-v1
+        magit-bury-buffer-function #'magit-restore-window-configuration))
 
 (provide 'setup__magit)

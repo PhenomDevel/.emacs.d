@@ -86,4 +86,4 @@ Lokaler Zustand (`custom.el`, `elpa/`, `eln-cache/`, `tree-sitter/`, Historie, C
 
 ## Nach Updates
 
-Nicht mehr verwendete Pakete einmalig entfernen (`M-x package-delete`): `ido-completing-read+`, `ido-vertical-mode`, `crm-custom`, `smex`, `counsel`, `swiper`, `magit-popup`, `scss-mode`, `tide`, `emojify`, `company-quickhelp`, `clojure-mode-extra-font-locking`, `company`. Insbesondere `scss-mode` überdeckt sonst das eingebaute `scss-mode`.
+Nicht mehr verwendete Pakete einmalig entfernen (`M-x package-delete`): `ido-completing-read+`, `ido-vertical-mode`, `crm-custom`, `smex`, `counsel`, `swiper`, `magit-popup`, `scss-mode`, `tide`, `emojify`, `company-quickhelp`, `clojure-mode-extra-font-locking`, `company`, `cider-eval-sexp-fu`, `eval-sexp-fu`, `fullframe`, `paxedit`. Insbesondere `scss-mode` überdeckt sonst das eingebaute `scss-mode`.
