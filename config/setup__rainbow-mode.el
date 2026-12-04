@@ -14,7 +14,7 @@
   (("C-c rm" . rainbow-mode))
 
   :hook
-  ((sass-mode) . rainbow-mode)
+  (css-mode . rainbow-mode)
 
   ;; Add more
   )

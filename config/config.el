@@ -21,7 +21,6 @@
 (require 'setup__corfu)
 (require 'setup__org-mode)
 (require 'setup__formatting)
-;; (require 'setup__treemacs)
 ;;
 ;;
 ;;;; =============================================================================
@@ -46,7 +45,6 @@
 (require 'setup__expand-region)
 (require 'setup__clojure-mode)
 (require 'setup__paredit)
-(require 'setup__sass-mode)
 (require 'setup__markdown-mode)
 (require 'setup__treesit)
 (require 'setup__lua-mode)

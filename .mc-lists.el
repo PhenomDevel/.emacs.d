@@ -5,7 +5,6 @@
       '(
 	cider-load-buffer
 	end-of-buffer
-	haml-electric-backspace
 	indent-for-tab-command
 	kill-sentence
 	org-delete-char

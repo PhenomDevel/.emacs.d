@@ -8,7 +8,7 @@
 
 ;; Visit one file per configured mode so mode hooks and deferred packages load
 (let ((dir (make-temp-file "emacs-ci" t)))
-  (dolist (f '("a.clj" "b.cljs" "c.ts" "d.scss" "e.sass" "f.lua" "g.el"
+  (dolist (f '("a.clj" "b.cljs" "c.ts" "d.scss" "f.lua" "g.el"
                "h.yml" "README.md" "i.org" "Jenkinsfile"))
     (let ((path (expand-file-name f dir)))
       (write-region (pcase (file-name-extension f)
