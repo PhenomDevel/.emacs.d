@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/PhenomDevel/.emacs.d/actions/workflows/ci.yml/badge.svg)](https://github.com/PhenomDevel/.emacs.d/actions/workflows/ci.yml)
 
-Persönliche Emacs-Konfiguration, Schwerpunkt Clojure/ClojureScript (CIDER, clojure-lsp), dazu TypeScript, Lua, SCSS/Sass, YAML, Markdown, Groovy.
+Persönliche Emacs-Konfiguration, Schwerpunkt Clojure/ClojureScript (CIDER, clojure-lsp), dazu TypeScript, Lua, SCSS, YAML, Markdown, Groovy.
 
 ## Voraussetzungen
 
