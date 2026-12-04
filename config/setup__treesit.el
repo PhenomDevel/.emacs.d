@@ -13,7 +13,8 @@
   "Grammar and the built-in mode that needs it.")
 
 ;; Emacs 31 pins these commits in its ts-mode files. Older versions clone by
-;; branch/tag only, and their yaml-ts-mode targets the ikatyang grammar.
+;; branch/tag only; yaml v0.7.0 is the commit Emacs 31 pins (C scanner, unlike
+;; the unmaintained ikatyang grammar whose C++ scanner often fails to load).
 (defvar my/treesit-recipes
   (if (>= emacs-major-version 31)
       '((typescript "https://github.com/tree-sitter/tree-sitter-typescript"
@@ -30,7 +31,7 @@
                   "v0.23.2" "typescript/src")
       (tsx "https://github.com/tree-sitter/tree-sitter-typescript"
            "v0.23.2" "tsx/src")
-      (yaml "https://github.com/ikatyang/tree-sitter-yaml" "v0.5.0")
+      (yaml "https://github.com/tree-sitter-grammars/tree-sitter-yaml" "v0.7.0")
       (lua "https://github.com/tree-sitter-grammars/tree-sitter-lua" "v0.3.0"))))
 
 (defun my/treesit-ready-p (lang)
