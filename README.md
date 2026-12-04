@@ -17,7 +17,7 @@ Persönliche Emacs-Konfiguration, Schwerpunkt Clojure/ClojureScript (CIDER, cloj
 | `clj-kondo` | flycheck-Linting, nur wenn kein `clojure-lsp` installiert ist |
 | `typescript-language-server` + `node` | lsp für TypeScript |
 | `pandoc` | Markdown-Vorschau/-Export |
-| C-Compiler | tree-sitter-Grammatiken (`M-x my/install-typescript-grammars`) |
+| C-Compiler | tree-sitter-Grammatiken für TypeScript/TSX, YAML, Lua: werden beim ersten Start einmalig gebaut, sonst gelten die klassischen Modi (manuell: `M-x my/treesit-install-grammars`) |
 
 ### macOS
 
