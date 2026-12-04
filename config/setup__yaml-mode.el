@@ -1,7 +1,8 @@
 ;; -*- lexical-binding: t -*-
-;; The package registers .yaml and .yml itself
+;; Fallback when yaml-ts-mode isn't available (see setup__treesit)
 
-(use-package yaml-mode
-  :defer t)
+(unless (my/treesit-ready-p 'yaml)
+  (use-package yaml-mode
+    :defer t))
 
 (provide 'setup__yaml-mode)

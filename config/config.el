@@ -51,6 +51,7 @@
 (require 'setup__paredit)
 (require 'setup__sass-mode)
 (require 'setup__markdown-mode)
+(require 'setup__treesit)
 (require 'setup__lua-mode)
 (require 'setup__groovy-mode)
 (require 'setup__yaml-mode)

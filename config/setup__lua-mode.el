@@ -1,15 +1,8 @@
 ;; -*- lexical-binding: t -*-
-(use-package
-  lua-mode
+;; Fallback when lua-ts-mode isn't available (Emacs 29, or no grammar)
 
-  :ensure t
-
-  :defer t
-
-  :mode
-  (("\\.lua\\'" . lua-mode))
-
-  ;; Add more
-  )
+(unless (and (fboundp 'lua-ts-mode) (my/treesit-ready-p 'lua))
+  (use-package lua-mode
+    :mode ("\\.lua\\'" . lua-mode)))
 
 (provide 'setup__lua-mode)
